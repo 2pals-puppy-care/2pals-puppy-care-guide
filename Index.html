@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2 Pal's Puppy Care | Best Puppy Products & Training</title>
+<style>
+body { font-family: Arial; margin:0; background:#f4f6f8; }
+header { background:#0d47a1; color:white; padding:30px; text-align:center; }
+nav { background:#1565c0; padding:10px; text-align:center; }
+nav a { color:white; margin:10px; text-decoration:none; font-weight:bold; }
+.container { max-width:1100px; margin:auto; padding:20px; }
+.card { background:white; padding:20px; margin:15px 0; border-radius:10px; box-shadow:0 3px 8px rgba(0,0,0,0.1); }
+.btn { background:#ff9800; color:white; padding:10px 15px; border-radius:6px; text-decoration:none; display:inline-block; margin-top:10px; }
+.grid { display:grid; grid-template-columns: repeat(auto-fit, minmax(220px,1fr)); gap:15px; }
+img { width:100%; border-radius:8px; }
+footer { background:#0d47a1; color:white; text-align:center; padding:20px; }
+</style>
+</head>
+<body>
+
+<header>
+<h1>2 Pal's Puppy Care</h1>
+<p>Expert Puppy Advice • Product Reviews • Vet Resources</p>
+</header>
+
+<nav>
+<a href="#shop">Shop</a>
+<a href="#blog">Guides</a>
+<a href="#vet">Vet Finder</a>
+<a href="#email">Newsletter</a>
+</nav>
+
+<div class="container">
+
+<div class="card">
+<h2>🚀 Start Here: New Puppy Owner Guide</h2>
+<p>If you're new, start with our complete puppy guide and recommended products.</p>
+<a href="#blog" class="btn">Read Guides</a>
+</div>
+
+<div class="card" id="shop">
+<h2>🔥 Best Selling Puppy Products</h2>
+<div class="grid">
+<a href="https://www.amazon.com" target="_blank"><img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e"><p>Top Puppy Toys</p></a>
+<a href="https://www.chewy.com" target="_blank"><img src="https://images.unsplash.com/photo-1558788353-f76d92427f16"><p>Best Dog Food</p></a>
+<a href="https://www.petco.com" target="_blank"><img src="https://images.unsplash.com/photo-1517849845537-4d257902454a"><p>Leashes & Gear</p></a>
+<a href="https://www.petsmart.com" target="_blank"><img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b"><p>Dog Beds</p></a>
+</div>
+</div>
+
+<div class="card" id="blog">
+<h2>📚 High-Value Puppy Guides (Money Pages)</h2>
+
+<h3>Best Puppy Food (2026 Guide)</h3>
+<p>Choosing the right food is critical. Look for real meat, balanced nutrients, and vet recommendations.</p>
+<a href="https://www.chewy.com" class="btn" target="_blank">View Top Foods</a>
+
+<h3>Top 5 Puppy Training Tools</h3>
+<p>Training success depends on consistency and the right tools.</p>
+<a href="https://www.amazon.com" class="btn" target="_blank">See Training Tools</a>
+
+<h3>Best Dog Crates for Safety</h3>
+<p>A crate provides security and helps with house training.</p>
+<a href="https://www.amazon.com" class="btn" target="_blank">Browse Crates</a>
+
+</div>
+
+<div class="card" id="vet">
+<h2>📍 Find a Vet Near You</h2>
+<p>Search your location and use Google Maps for top-rated vets.</p>
+<input type="text" id="loc" placeholder="Enter city">
+<button class="btn" onclick="findVet()">Search</button>
+<p id="result"></p>
+</div>
+
+<div class="card" id="email">
+<h2>📩 Get Weekly Puppy Tips + Deals</h2>
+<p>Join and get exclusive training tips and product recommendations.</p>
+<input type="email" placeholder="Enter email">
+<button class="btn">Subscribe</button>
+</div>
+
+<div class="card">
+<h2>💰 Support & Donations</h2>
+<a href="#" class="btn">Donate via PayPal</a>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 2 Pal's Puppy Care | Affiliate commissions may be earned</p>
+</footer>
+
+<script>
+function findVet(){
+let l=document.getElementById('loc').value;
+document.getElementById('result').innerHTML='Search "vet near '+l+'" on Google Maps for best results.';
+}
+</script>
+
+</body>
+</html>
